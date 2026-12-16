@@ -1,0 +1,714 @@
+
+<! html>DOCTYPE
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABHISHEK GAMING | Official Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #090909;
+    color: white;
+    font-family: Georgia, serif;
+}
+
+:root {
+    --orange: #ff6500;
+    --dark: #151515;
+}
+
+/* NAVBAR */
+
+header {
+    background: #111;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--orange);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: var(--orange);
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--orange);
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    color: white;
+    font-size: 28px;
+    border: none;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 15px;
+    background:
+    radial-gradient(circle, #27201b, #090909 70%);
+}
+
+.hero h1 {
+    font-size: clamp(32px, 6vw, 55px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--orange);
+}
+
+.hero p {
+    color: #ccc;
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--orange);
+    color: white;
+    padding: 15px 35px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid var(--orange);
+    transition: .3s;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: transparent;
+    color: var(--orange);
+    transform: translateY(-4px);
+}
+
+/* COMMON SECTION */
+
+section {
+    padding: 75px 7%;
+    text-align: center;
+}
+
+.section-title {
+    color: var(--orange);
+    font-size: 34px;
+    margin-bottom: 35px;
+}
+
+.card {
+    background: var(--dark);
+    border: 1px solid var(--orange);
+    border-radius: 18px;
+    padding: 35px 20px;
+    margin: 20px auto;
+    max-width: 850px;
+    transition: .3s;
+}
+
+.card:hover {
+    box-shadow: 0 0 20px #ff650055;
+    transform: translateY(-5px);
+}
+
+/* PROFILE */
+
+.profile-name {
+    font-size: 28px;
+    color: var(--orange);
+    margin-bottom: 15px;
+}
+
+.profile p {
+    color: #ddd;
+    font-size: 18px;
+    margin: 14px 0;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    max-width: 850px;
+    margin: 25px auto;
+}
+
+.stat {
+    background: #191919;
+    border: 1px solid var(--orange);
+    border-radius: 12px;
+    padding: 25px 10px;
+}
+
+.stat h3 {
+    color: var(--orange);
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+/* GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.gallery-item {
+    background: #191919;
+    border: 1px solid #ff6500;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.gallery-img {
+    height: 160px;
+    background: linear-gradient(135deg, #27201b, #ff6500);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+}
+
+.gallery-item h3 {
+    padding: 18px;
+}
+
+/* CONTACT */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.social-links a {
+    text-decoration: none;
+    background: var(--orange);
+    color: white;
+    padding: 13px 22px;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.social-links a:hover {
+    background: white;
+    color: var(--orange);
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    color: #aaa;
+    border-top: 1px solid #444;
+}
+
+footer span {
+    color: var(--orange);
+}
+
+/* ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: .7s;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width: 700px) {
+
+    header {
+        padding: 16px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #111;
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        border-bottom: 2px solid var(--orange);
+        gap: 22px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 29px;
+    }
+}
+  
+/* NEON GAMING EFFECT */
+
+.profile {
+    background: linear-gradient(145deg, #1c1c1c, #090909);
+    border: 2px solid #ff6500;
+    border-radius: 20px;
+    box-shadow: 0 0 15px #ff6500;
+    animation: neonGlow 2s infinite alternate;
+}
+
+.profile-name {
+    color: #ff6500;
+    text-shadow: 0 0 12px #ff6500;
+    font-size: 32px;
+}
+
+.stat {
+    border: 1px solid #ff6500;
+    box-shadow: 0 0 10px #ff650044;
+}
+
+@keyframes neonGlow {
+    from {
+        box-shadow: 0 0 8px #ff650055;
+    }
+    to {
+        box-shadow: 0 0 22px #ff6500;
+    }
+}
+#gamingLoader {
+    position: fixed;
+    inset: 0;
+    background: #000;
+    z-index: 99999;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #ff6500;
+    text-align: center;
+}
+
+.loaderBar {
+    width: 180px;
+    height: 5px;
+    background: #ff6500;
+    margin-top: 20px;
+    animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+    0% { transform: scaleX(0.1); }
+    100% { transform: scaleX(1); }
+}
+/* NEON GAMING BACKGROUND */
+body {
+    background-color: #050505;
+    background-image:
+        radial-gradient(circle at 10% 20%, rgba(255,101,0,0.12), transparent 30%),
+        radial-gradient(circle at 90% 80%, rgba(255,101,0,0.10), transparent 30%);
+    background-attachment: fixed;
+}
+
+section {
+    position: relative;
+    overflow: hidden;
+}
+
+section::before {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    background: rgba(255,101,0,0.06);
+    filter: blur(60px);
+    border-radius: 50%;
+    top: 10px;
+    right: 10px;
+    pointer-events: none;
+button, .btn, a.button {
+    transition: 0.3s ease;
+}
+
+button:hover, .btn:hover, a.button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 10px #ff6500,
+                0 0 25px #ff6500;
+}}</style>
+  
+</head>
+
+<body>
+<!-- GAMING LOADER -->
+<div id="gamingLoader">
+    <h1>🔥 ABHISHEK GAMING 🔥</h1>
+    <p>LOADING GAME...</p>
+    <div class="loaderBar"></div>
+</div>
+<!-- NAVBAR -->
+
+<header>
+    <div class="logo">ABHISHEK GAMING</div>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <nav id="navbar">
+        <a href="#home" onclick="closeMenu()">HOME</a>
+        <a href="#about" onclick="closeMenu()">ABOUT</a>
+        <a href="#profile" onclick="closeMenu()">PROFILE</a>
+        <a href="#gallery" onclick="closeMenu()">GALLERY</a>
+        <a href="#contact" onclick="closeMenu()">CONTACT</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="reveal">
+        <h1>WELCOME TO <span>MY WORLD</span></h1>
+        <p>Gaming • Passion • Victory 🔥</p>
+
+        <a href="#about" class="btn">LET'S GO</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about" class="reveal">
+    <h2 class="section-title">🔥 FREE FIRE ZONE</h2>
+
+    <div class="card">
+        <h2 style="color:#ff6500; margin-bottom:20px;">
+            Welcome Gamers!
+        </h2>
+
+        <p style="font-size:19px; line-height:1.8;">
+            Welcome to ABHISHEK GAMING!
+            This is my official gaming website.
+            <br>
+            Ready For The Battle?
+        </p>
+    </div>
+</section>
+
+<!-- PROFILE -->
+
+<section id="profile" class="reveal">
+    <h2 class="section-title">👑 MY GAMING PROFILE</h2>
+
+    <div class="card profile">
+        <h2 class="profile-name">ABHISHEK FF</h2>
+
+        <p>🎮 Level: 62</p>
+        <p>🔥 Gaming Lover</p>
+        <p>🏆 Free Fire Player</p>
+        <p>🆔 UID: 10057412221</p>
+
+        <button class="btn" onclick="copyUID()">
+            COPY MY UID
+        </button>
+    </div>
+
+    <div class="stats">
+        <div class="stat">
+            <h3>62</h3>
+            <p>PLAYER LEVEL</p>
+        </div>
+
+        <div class="stat">
+            <h3>FF</h3>
+            <p>FAVOURITE GAME</p>
+        </div>
+
+        <div class="stat">
+            <h3>🔥</h3>
+            <p>GAMING PASSION</p>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery" class="reveal">
+    <h2 class="section-title">🎬 GAMING GALLERY</h2>
+
+    <div class="gallery">
+
+        <div class="gallery-item">
+            <div class="gallery-img">🎮</div>
+            <h3>Gameplay Videos</h3>
+        </div>
+
+        <div class="gallery-item">
+            <div class="gallery-img">🔥</div>
+            <h3>Booyah Moments</h3>
+        </div>
+
+        <div class="gallery-item">
+            <div class="gallery-img">🏆</div>
+            <h3>Gaming Highlights</h3>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+  
+<!-- FREE FIRE CHARACTER GALLERY -->
+<section class="reveal">
+    <h2 class="section-title">🔥 FREE FIRE CHARACTERS</h2>
+
+    <div class="gallery">
+
+        <div class="gallery-item">
+            <div class="gallery-img">⚡</div>
+            <h3>CHRONO</h3>
+            <p>Time Master</p>
+        </div>
+
+        <div class="gallery-item">
+            <div class="gallery-img">🔥</div>
+            <h3>HAYATO</h3>
+            <p>Samurai Warrior</p>
+        </div>
+
+        <div class="gallery-item">
+            <div class="gallery-img">🏃</div>
+            <h3>KELLY</h3>
+            <p>Speed Legend</p>
+        </div>
+
+        <div class="gallery-item">
+            <div class="gallery-img">👑</div>
+            <h3>ALOK</h3>
+            <p>DJ Legend</p>
+        </div>
+
+    </div>
+</section>
+<!-- END CHARACTER GALLERY -->
+
+
+<section id="contact" class="reveal">
+    <h2 class="section-title">📱 CONTACT ME</h2>
+
+    <div class="card">
+        <h2 style="color:#ff6500;">
+            FOLLOW ABHISHEK GAMING
+        </h2>
+
+        <p style="margin-top:20px; color:#ccc;">
+            Join My Gaming Journey!
+        </p>
+
+        <div class="social-links">
+
+            <a href="https://www.youtube.com/@gamerabhishekyt01?sub_confirmation=1"
+               target="_blank">▶ YouTube</a>
+
+            <a href="https://www.instagram.com/"
+               target="_blank">📸 Instagram</a>
+
+        </div>
+    </div>
+</section>
+<!-- VISITOR COUNTER -->
+<section class="card">
+    <h2 style="color:#ff6500;">👀 VISITOR COUNTER</h2>
+    <h1 id="visitorCount" style="color:white;">0</h1>
+    <p>Total Visits</p>
+</section>
+<!-- FOOTER -->
+
+<!-- GAMING LIVE CLOCK -->
+<section id="gaming-clock">
+    <h2 class="section-title">⏰ GAMING LIVE CLOCK</h2>
+
+    <div class="card">
+        <h2 id="liveTime"
+        style="color:#ff6500;font-size:35px;">
+            00:00:00
+        </h2>
+
+        <p id="liveDate" style="margin-top:15px;">
+            Loading Date...
+        </p>
+
+        <h3 style="margin-top:20px;color:#ff6500;">
+            🔥 ABHISHEK GAMING
+        </h3>
+    </div>
+</section>
+
+<footer>
+    <p>© <span id="year"></span>
+    <span>ABHISHEK GAMING</span></p>
+
+    <p style="margin-top:10px;">
+        Made With ❤️ By ABHISHEK
+    </p>
+</footer>
+
+<script>
+
+// MOBILE MENU
+
+function toggleMenu() {
+    document.getElementById("navbar")
+    .classList.toggle("active");
+}
+
+function closeMenu() {
+    document.getElementById("navbar")
+    .classList.remove("active");
+}
+
+// COPY UID
+
+function copyUID() {
+    const uid = "10057412221";
+
+    if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(uid)
+        .then(() => alert("UID Copied Successfully! 🔥"))
+        .catch(() => alert("UID: " + uid));
+    } else {
+        alert("My Free Fire UID: " + uid);
+    }
+}
+
+// SCROLL ANIMATION
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+// CURRENT YEAR
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+// LIVE DIGITAL CLOCK
+
+function updateGamingClock() {
+    const now = new Date();
+
+    document.getElementById("liveTime").textContent =
+        now.toLocaleTimeString("en-IN");
+
+    document.getElementById("liveDate").textContent =
+        now.toLocaleDateString("en-IN", {
+            weekday: "long",
+            year: "numeric",
+            month: "long",
+            day: "numeric"
+        });
+}
+
+updateGamingClock();
+setInterval(updateGamingClock, 1000);
+// VISITOR COUNTER
+let visits = localStorage.getItem("abhishekVisits") || 0;
+visits++;
+localStorage.setItem("abhishekVisits", visits);
+document.getElementById("visitorCount").textContent = visits;
+  // REMOVE GAMING LOADER
+window.addEventListener("load", function() {
+    setTimeout(function() {
+        document.getElementById("gamingLoader").style.display = "none";
+    }, 2000);
+});
+</script>
+<audio id="bgMusic" loop>
+    <source src="Music/bgmusic.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="toggleMusic()" id="musicBtn">
+    🎵 MUSIC ON
+</button>
+
+<script>
+const music = document.getElementById("bgMusic");
+const btn = document.getElementById("musicBtn");
+
+function toggleMusic() {
+    if (music.paused) {
+        music.play();
+        btn.innerHTML = "🔇 MUSIC OFF";
+    } else {
+        music.pause();
+        btn.innerHTML = "🎵 MUSIC ON";
+    }
+}
+</script>
+</body>
+</html>
